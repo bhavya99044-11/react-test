@@ -34,7 +34,7 @@ import {
   pieData2,
   pieData3,
   pieData4,
-} from "../components/uiElements/uiElementsData";
+} from "@/utils/constants.js";
 
 export default function UIElements() {
   const [loading, setLoading] = useState(true);
